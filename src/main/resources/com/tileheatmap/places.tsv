@@ -1,0 +1,1060 @@
+# The game's own world map labels, read from the game cache (world map elements with a text label).
+# tier	x	y	plane	label   (1 = region / ocean, 2 = city / town, 3 = smaller place; | = line break, as on the game map)
+1	2755	2755	0	Ape Atoll
+1	2916	2790	0	Ardent|Ocean
+1	3767	2581	0	Cursed|Archipelago
+1	3456	5824	0	Desert Island
+1	3682	2854	0	Eastern|Ocean
+1	2546	2950	0	Feldip|Hills
+1	1251	3991	0	Forgotten|Ocean
+1	3721	3781	0	Fossil|Island
+1	2367	3879	0	Fremennik Isles
+1	2679	3646	0	Fremennik|Province
+1	2209	2878	0	Isle of Souls
+1	2860	3059	0	Karamja
+1	1265	3649	0	Kebos|Lowlands
+1	3311	2930	0	Kharidian|Desert
+1	2988	3412	0	Kingdom of|Asgarnia
+1	1600	3700	0	Kingdom of|Great Kourend
+1	2578	3370	0	Kingdom of|Kandarin
+1	3217	3321	0	Kingdom of|Misthalin
+1	1510	3195	0	Kingdom of|Varlamore
+1	2141	3877	0	Lunar Isle
+1	3552	3432	0	Morytania
+1	3725	3028	0	Mos Le'Harmless
+1	2477	4085	0	Northern|Ocean
+1	2104	2491	0	Shrouded|Ocean
+1	1387	2629	0	Sunset|Ocean
+1	3187	2455	0	The Great|Conch
+1	2240	3264	0	Tirannwn
+1	3264	6016	0	Tirannwn
+1	2846	3736	0	Troll|Country
+1	2865	2436	0	Unquiet|Ocean
+1	3575	3911	0	Untamed|Ocean
+1	1996	3331	0	Western|Ocean
+1	3552	6120	0	Wild Varrock
+1	3144	3781	0	Wilderness
+2	1103	3045	0	Aehecatl
+2	1157	3218	0	Aestuarium|Tempestus
+2	3313	3171	0	Al Kharid
+2	1391	2942	0	Aldarin
+2	2875	5216	0	Ancient|Prison
+2	3642	4019	0	Ancient|Reef
+2	2759	2359	0	Anglerfish's|Light
+2	2339	3295	0	Arandar
+2	3363	6047	0	Arandar
+2	1678	3752	0	Arceuus
+2	2837	5280	2	Armadyl's|Eyrie
+2	2849	2754	0	Arrow|Passage
+2	1405	3363	0	Auburnvale
+2	1417	3320	0	Auburn|Valley
+2	1765	2901	0	Aureum|Coast
+2	1618	3020	0	Avium|Savannah
+2	2349	3002	0	Backwater
+2	2832	5344	2	Bandos's|Stronghold
+2	3063	3416	0	Barbarian|Village
+2	2169	2558	0	Barracuda|Belt
+2	3282	2667	0	Bay of|Elidinis
+2	3070	3177	0	Bay of|Sarim
+2	1310	1277	0	Beware of|the dog
+2	2908	9689	0	Black Knights'|Base
+2	3429	3641	0	Bleakwater|Bay
+2	2388	2866	0	Breakbone|Strait
+2	2779	3174	0	Brimhaven
+2	2752	3263	0	Brimhaven|Passage
+2	3497	3219	0	Burgh de Rott
+2	2895	3549	0	Burthorpe
+2	1190	2642	0	Calidum|Reach
+2	1440	9568	1	Cam Torum
+2	2924	5814	0	Camdozaal|Mines
+2	2971	5823	0	Camdozaal|Vault
+2	3491	3487	0	Canifis
+2	2836	3457	0	Catherby
+2	2823	3410	0	Catherby|Bay
+2	1713	3127	0	Civitas illa|Fortis
+2	2570	2858	0	Corsair|Cove
+2	1687	3427	0	Crabclaw|Bay
+2	2839	3271	0	Crandor
+2	1982	3247	0	Crystal|Sea
+2	1272	3414	0	Custodia|Mountains
+2	1141	3942	0	Dagger's|Edge
+2	3424	4088	0	Daimon's|Crater
+2	3552	6160	0	Dark Warrior's|Palace
+2	3626	3363	0	Darkmeyer
+2	2336	5184	0	Death
+2	1949	2793	0	Deepfin|Point
+2	3902	3559	0	Dragon's|Maw
+2	3120	3267	0	Draynor|Village
+2	1239	2948	0	Dusk's|Maw
+2	2337	3486	0	Eagles'|Peak
+2	3892	3148	0	Eastern|Ridge
+2	2597	3298	0	East|Ardougne
+2	3723	3694	0	Echoing|Rift
+2	3098	3488	0	Edgeville
+2	3358	3237	0	Emir's|Arena
+2	2850	3379	0	Entrana
+2	2609	3874	0	Etceteria
+2	1792	4095	0	Everwinter|Sea
+2	2989	3355	0	Falador
+2	2016	5184	0	Famine
+2	2699	2955	0	Feldip|Gulf
+2	3151	3635	0	Ferox|Enclave
+2	3308	4002	0	Fiend's|Passage
+2	3808	2499	0	Forbidden|Depths
+2	1821	3020	0	Fortis|Bay
+2	2349	3747	0	Fremennik|Strait
+2	2593	3724	0	Fremensund
+2	1556	4113	0	Frostgrave|Depths
+2	3376	3164	0	Giants'|Plateau
+2	3010	5798	0	Golem|Workshop
+2	2455	3591	0	Grandroot|Bay
+2	3755	3446	0	Gravewater|Bay
+2	1527	3380	0	Great|Sound
+2	1106	3553	0	Grieving|Bight
+2	2528	3046	0	Gu'Tanoth
+2	2623	3036	0	Gu'tanoth|Bay
+2	1910	3757	0	Gulf of|Kourend
+2	2199	3409	0	Gwenith
+2	3223	6161	0	Gwenith
+2	3866	3330	0	Hallowed|Sea
+2	3808	2863	0	Harmony
+2	3642	3578	0	Haunted|Coast
+2	3580	3488	0	Haunted|Woods
+2	2634	3426	0	Hemenster
+2	1760	5188	0	Here be a|big mole
+2	1278	2371	0	Horizon's|End
+2	1917	3597	0	Hosidian|Sea
+2	1750	3607	0	Hosidius
+2	2681	4048	0	Iceberg
+2	3009	3487	0	Ice|Mountain
+2	2662	3855	0	Idestia|Strait
+2	2243	3186	0	Isafdar
+2	2392	3822	0	Jatizso
+2	3298	9503	0	Kalphite|Cave
+2	3488	9535	0	Kalphite|Lair
+2	2395	3947	0	Kannski|Tides
+2	1372	3044	0	Kastori
+2	1255	3622	0	Kebos Swamp
+2	1163	3734	0	Kebos|Shore
+2	2844	2923	0	Kharazi Jungle
+2	2822	2851	0	Kharazi|Strait
+2	3103	2968	0	Kharidian|Sea
+2	1668	3675	0	Kingstown
+2	1553	3456	0	Kourend|Woodland
+2	1060	3379	0	Last|Gasp
+2	1767	3241	0	Litus|Lucis
+2	2346	3180	0	Lletya
+2	1503	3798	0	Lovakengj
+2	1447	3994	0	Lovkengj's|Shroud
+2	1312	10292	0	Lower level
+2	1440	10111	0	Lower level
+2	1504	9983	1	Lower level
+2	1743	5375	0	Lower level
+2	2623	6207	0	Lower level
+2	2718	9984	0	Lower level
+2	2720	5375	0	Lower level
+2	3184	4544	0	Lower level
+2	3744	5695	0	Lower level
+2	3808	10112	0	Lower level
+2	3239	3234	0	Lumbridge
+2	3184	3106	0	Lumbridge|Basin
+2	2183	3904	0	Lunar|Bay
+2	2124	4070	0	Lunar|Sea
+2	2763	2784	0	Marim
+2	3619	3263	0	Meiyerditch
+2	3057	2721	0	Menaphite|Sea
+2	3211	2762	0	Menaphos
+2	1318	10268	1	Middle level
+2	1440	10111	1	Middle level
+2	1504	9983	2	Middle level
+2	2623	6207	1	Middle level
+2	2720	5375	1	Middle level
+2	3168	4544	1	Middle level
+2	2545	3879	0	Miscellania
+2	1384	2866	0	Mistrock
+2	1427	2747	0	Misty|Sea
+2	1312	3670	0	Molch
+2	1442	3250	0	Mons|Gratia
+2	2105	3814	0	Moonshadow
+2	2496	5140	0	Mor Ul Rek
+2	3446	3385	0	Mort Myre|Swamp
+2	3491	3281	0	Mort'ton
+2	3902	2981	0	Mos|Le'Water
+2	3712	5648	1	Motherlode Mine
+2	1311	3808	0	Mount|Karuulm
+2	1248	3552	0	Mount|Quidamortem
+2	2981	3090	0	Mudskipper|Sound
+2	3694	3122	0	Murkshore|Sea
+2	2530	2742	0	Mythic|Sea
+2	3429	2902	0	Nardah
+2	2320	3821	0	Neitiznot
+2	1630	3930	0	Northern|Tundras
+2	2159	5170	0	Nothing|interesting|happens|here
+2	1510	2528	0	Ochre|Sea
+2	2937	5773	0	Offering|Altar
+2	2644	2828	0	Oo'glog|Channel
+2	3262	2237	0	Pearl|Bank
+2	2144	5248	0	Pestilence
+2	1928	3397	0	Pilgrims'|Passage
+2	2331	3604	0	Piscatoris
+2	2231	3679	0	Piscatoris|Sea
+2	2241	3098	0	Poison Waste
+2	3356	2980	0	Pollnivneach
+2	2163	3483	0	Porth|Gwenith
+2	2124	3205	0	Porth|Neigwl
+2	2659	3189	0	Port|Khazard
+2	3673	3487	0	Port|Phasmatys
+2	1824	3704	0	Port|Piscarilius
+2	1892	3303	0	Port|Roberts
+2	3047	3221	0	Port|Sarim
+2	2240	3328	0	Prifddinas
+2	3264	6080	0	Prifddinas
+2	1506	3241	0	Quetzacalli|Gorge
+2	2278	2340	0	Rainbow|Reef
+2	1445	3164	0	Ralos'|Rise
+2	2874	2497	0	Red|Reef
+2	2797	2518	0	Red|Rock
+2	2672	3681	0	Rellekka
+2	2960	3222	0	Rimmington
+2	2887	3249	0	Rimmington|Strait
+2	3413	2832	0	Ruins of|Ullek
+2	3171	2841	0	Ruins of|Unkah
+2	3479	3098	0	Ruins of|Uzer
+2	1635	3296	0	Salvager|Overlook
+2	3518	3145	0	Sanctuary's|End
+2	2596	7840	0	Sangvesti
+2	1784	2578	0	Sapphire|Sea
+2	2908	5270	0	Saradomin's|Encampment
+2	3485	2818	0	Scabaras'|Shallows
+2	3054	2344	0	Sea of|Shells
+2	2250	2707	0	Sea of|Souls
+2	2692	3489	0	Seers'|Village
+2	1536	3552	0	Shayzien
+2	1510	3664	0	Shayzien|Encampment
+2	2849	2986	0	Shilo Village
+2	2750	4103	0	Shiverwake|Expanse
+2	3894	2691	0	Shrieking|Waters
+2	3718	3330	0	Slepe
+2	3718	3259	0	Slepe|Sound
+2	3298	2783	0	Sophanem
+2	2771	7832	0	Sotfa|Forest
+2	2207	2932	0	Soul Wars|Arena
+2	2210	2851	0	Soul Wars|Lobby
+2	2091	2806	0	Soul|Bay
+2	1984	2397	0	Southern|Expanse
+2	2553	4014	0	Stoneheart|Sea
+2	3754	2908	0	Strait of|Discord
+2	2704	3131	0	Strait of|Khazard
+2	2496	10112	0	Sub-level 1
+2	1888	4352	3	Sub-level 2
+2	1888	4352	2	Sub-level 3
+2	1888	4352	1	Sub-level 4
+2	1888	4352	0	Sub-level 5
+2	2888	4360	0	Sub-level 6
+2	1354	3876	0	Sulphur|Cove
+2	1538	2933	0	Sunset|Bay
+2	1516	2990	0	Sunset|Coast
+2	2794	3066	0	Tai Bwo|Wannai
+2	3644	2674	0	Tainted|Tides
+2	1220	3113	0	Tal Teklan
+2	2900	3458	0	Taverley
+2	1284	3256	0	Tempestus
+2	3015	2847	0	Tempoross|Cove
+2	3669	2307	0	The Accursed|Sea
+2	3852	3985	0	The Eastern|Doldrums
+2	1276	4070	0	The Endless|Sea
+2	3462	2614	0	The Iron|Sea
+2	2518	2316	0	The Lonely|Sea
+2	3161	4067	0	The Searing|Sea
+2	2757	2636	0	The Simian|Sea
+2	3082	2878	0	The Storm|Tempor
+2	3166	2414	0	The Summer|Shore
+2	3443	3923	0	The|Cinderwaters
+2	1512	3288	0	The|Darkfrost
+2	1884	2729	0	The|Everdeep
+2	3042	2992	0	The|Pandemonium
+2	3925	3796	0	The|Precipice
+2	1570	3241	0	The|Proudspire
+2	2445	2505	0	The|Skullhorde
+2	1155	3391	0	The|Stranglewood
+2	2119	3362	0	Tirannwn|Bight
+2	1302	3098	0	Tlati|Rainforest
+2	3337	2461	0	Tortugan|Sea
+2	2433	3454	0	Tree Gnome|Stronghold
+2	2528	3174	0	Tree Gnome|Village
+2	2782	3863	0	Trollweiss|Mountain
+2	2844	3684	0	Troll|Stronghold
+2	3025	2595	0	Turtle|Belt
+2	1696	6104	0	Tutorial Island
+2	3105	3099	0	Tutorial Island
+2	3772	10288	1	Underwater
+2	1310	10228	2	Upper level
+2	1440	10111	2	Upper level
+2	1504	9983	3	Upper level
+2	1743	5375	1	Upper level
+2	2623	6207	2	Upper level
+2	2659	9599	2	Upper level
+2	2718	9991	1	Upper level
+2	2720	5375	2	Upper level
+2	2848	9535	1	Upper level
+2	2900	9855	1	Upper level
+2	3042	9581	1	Upper level
+2	3152	4544	2	Upper level
+2	3744	5695	1	Upper level
+2	3808	10144	3	Upper level
+2	3586	3010	0	Uzer|Channel
+2	2477	3815	0	V's|Belt
+2	2080	3626	0	Vagabonds|Rest
+2	3211	3450	0	Varrock
+2	2636	2666	0	Void Knights'|Outpost
+2	3776	10176	3	Volcano Mine
+2	1888	5184	0	War
+2	2878	3940	0	Weiss
+2	2777	3941	0	Weissmere
+2	2952	4031	0	Weiss|Melt
+2	1994	2977	0	Western|Gate
+2	2524	3308	0	West|Ardougne
+2	2849	3492	0	White Wolf|Mountain
+2	1969	3959	0	Winter's|Edge
+2	2710	3291	0	Witchaven
+2	1632	2844	0	Wyrm's|Waters
+2	2600	2240	0	Wyrmscraig
+2	3546	3776	0	Wyvern's|Wake
+2	2549	3091	0	Yanille
+2	2909	5363	2	Zamorak's|Fortress
+2	2158	3032	0	Zul-Egil
+3	3787	10156	0	A
+3	3105	2532	0	Abalone|Cliffs
+3	3444	3243	0	Abandoned|Mine
+3	2457	9788	0	Aberrant|Spectres
+3	1670	10091	0	Abyssal|demons
+3	3341	10164	0	Abyssal|demons
+3	3447	9970	3	Abyssal|demons
+3	3058	9776	0	Access to|Falador
+3	2900	6433	2	Administration
+3	2258	3246	0	Afon|Ganol
+3	2720	5248	0	Agility course
+3	2784	9568	0	Agility|Arena
+3	2815	3193	0	Agility|Arena
+3	2999	10350	0	Agility|course|spikes
+3	1368	10270	0	Alchemical|Hydra
+3	1394	9327	0	Alchemical|Society
+3	3681	3430	0	Alloviz|Estuary
+3	1664	10048	0	Altar
+3	1801	9950	0	Altar
+3	3060	5578	0	Altar
+3	1751	5290	1	Ancient|Forge
+3	1366	9568	0	Ancient|Prison
+3	1514	9583	0	Ancient|Shrine
+3	3512	2973	0	Ancient|Vault
+3	3087	5293	0	Anger
+3	2477	2711	0	Anglers'|Retreat
+3	1640	10033	0	Animated|axes
+3	2962	9784	0	Animated|axes
+3	1642	9994	0	Ankou
+3	2479	9806	0	Ankou
+3	3359	10080	0	Ankou
+3	1441	9633	1	Antechamber
+3	2597	7777	0	Apsul|Hunting|Ground
+3	3632	9815	0	Araxxor
+3	2540	2220	0	Ardeaglais
+3	2644	9702	0	Ardougne|Sewers
+3	2614	3273	0	Ardougne|Zoo
+3	2570	2250	0	Auchrie
+3	2127	2893	0	Avatar of|Creation
+3	2287	2935	0	Avatar of|Destruction
+3	3815	10172	0	B
+3	1894	9003	1	Baby dragons
+3	2669	9578	2	Baby green|dragons
+3	3036	3689	0	Bandit|Camp
+3	3175	2977	0	Bandit|Camp
+3	2060	9006	1	Bank vault
+3	3196	9822	0	Bank vault
+3	1615	9994	0	Banshees
+3	2525	3581	0	Barbarian|Assault
+3	2542	3558	0	Barbarian|Outpost
+3	1641	9576	0	Barracks
+3	3566	3291	0	Barrows
+3	2464	10402	0	Basilisks
+3	2479	10406	0	Basilisks
+3	2744	10004	0	Basilisks
+3	2420	10390	0	Basilisk|Knights
+3	2455	10388	0	Basilisk|Knights
+3	2569	9753	0	Bats
+3	2522	3232	0	Battlefield
+3	1368	3718	0	Battlefront
+3	2515	3462	0	Baxtorian|Falls
+3	1681	3108	0	Bazaar
+3	3170	3038	0	Bedabin|Camp
+3	2422	4375	0	Beware of the|mushrooms
+3	3052	9809	0	Beware of|the scorpions
+3	3235	10347	0	Beware of|the scorpions
+3	3018	3522	0	Black Knights'|Fortress
+3	1438	10066	0	Black demons
+3	2712	9485	0	Black demons
+3	3092	9965	0	Black demons
+3	3361	10121	0	Black demons
+3	2800	9820	1	Black dragons
+3	2839	9829	0	Black dragons
+3	3048	10272	0	Black dragons
+3	2827	10213	0	Black|Guard|H.Q.
+3	1722	10087	0	Black|demons
+3	2863	9780	0	Black|demons
+3	3364	10161	0	Black|dragons
+3	3594	6113	0	Blank Tower
+3	1496	3846	0	Blast Mine
+3	2930	10194	0	Blast|Furnace
+3	3365	3937	0	Blighted|Volcano
+3	1626	10028	0	Bloodvelds
+3	1681	10073	0	Bloodvelds
+3	1691	10017	0	Bloodvelds
+3	2459	9832	0	Bloodvelds
+3	3238	12437	0	Bloodvelds
+3	3251	12421	0	Bloodvelds
+3	3395	9930	3	Bloodvelds
+3	2128	2909	0	Blue|Base
+3	2127	9306	0	Blue|dragons
+3	2908	9807	0	Blue|dragons
+3	2930	9817	1	Blue|dragons
+3	3246	3746	0	Bone Yard
+3	1811	9951	0	Bone|Burner
+3	2697	5319	0	Bone|collector
+3	2985	9806	0	Boot
+3	3141	3623	0	Bounty|Hunter
+3	2144	5283	0	Box of|Health
+3	2914	10188	0	Brewery
+3	3680	9960	0	Brewery
+3	2401	9827	0	Brimstail
+3	1948	4071	0	Brittle|Isle
+3	1648	10095	0	Bronze & iron|dragons
+3	2656	9440	0	Bronze, iron &|steel dragons
+3	2736	9497	0	Bronze|dragons
+3	1622	10084	0	Brutal black, blue|& red dragons
+3	1773	5332	0	Brutal green|dragons
+3	2080	3681	0	Buccaneers'|Haven
+3	2081	10073	0	Buccaneers'|Laboratory
+3	2848	10054	1	Burntmeat's|Kitchen
+3	3830	10157	0	C
+3	2764	2979	0	Cairn Isle
+3	3293	3848	0	Callisto's|Den
+3	3359	10328	0	Callisto's|Den
+3	1436	3124	0	Cam Torum|Entrance
+3	2763	3505	0	Camelot|Castle
+3	2700	2711	0	Cape|Atoll
+3	3286	2334	0	Cape|Conch
+3	2432	3111	0	Castle Wars
+3	2507	7841	0	Castle|Drakan
+3	3553	3360	0	Castle|Drakan
+3	2895	9833	0	Cauldron of|Thunder
+3	2792	10001	0	Cave crawlers
+3	3775	9407	0	Cave horrors|&|albino bats
+3	3168	9758	0	Champions'|Challenge
+3	3201	3354	0	Champions'|Guild
+3	2934	3526	0	Chaos|Temple
+3	3238	3610	0	Chaos|Temple
+3	2934	9852	0	Chaos|druids
+3	3112	9932	0	Chaos|druids
+3	2920	9770	0	Chaos|dwarves
+3	3029	10312	0	Chaos|dwarves
+3	1718	3470	0	Charcoal|Burners
+3	2687	8865	0	Charred|Dungeon
+3	2642	2405	0	Charred|Island
+3	1445	3679	0	Chasm of Fire
+3	3230	9517	2	Chasm of|Tears
+3	2522	9299	0	Chinchompas
+3	1884	3435	0	Chinchompa|Island
+3	2379	3055	0	Chompy|Marsh
+3	3086	9932	0	Chronozon
+3	3413	3182	0	Citharede|Abbey
+3	1440	9518	1	City|Entrance
+3	3129	3623	0	Clan|Wars
+3	2573	3242	0	Clock Tower
+3	2600	3491	0	Coal|Trucks
+3	2792	10037	0	Cockatrice
+3	1640	2921	0	Colossal Wyrm|Remains
+3	1546	3633	0	Combat|Ring
+3	2519	3370	0	Combat|Training|Camp
+3	3122	5258	0	Confusion
+3	3137	3437	0	Cooks'|Guild
+3	3298	8864	1	Coral|Nurseries
+3	2986	4386	2	Corporeal|Beast
+3	2718	5367	1	Council|chamber
+3	3598	6067	0	Court of Chaos
+3	1683	9823	0	Crabclaw Caves
+3	1760	3424	0	Crabclaw|Isle
+3	2344	5216	0	Cradle of|Life
+3	2921	3282	0	Crafting|Guild
+3	2915	2723	0	Crash|Island
+3	3726	3360	0	Crombwick|Manor
+3	1685	9516	0	Crypt
+3	2966	9738	0	Crypt
+3	1306	3035	0	Crypt of|Tonali
+3	1268	3360	0	Custodia|Pass
+3	2920	9972	0	Cyclopes
+3	1650	10018	0	Cyclopes|& Axes
+3	1664	9997	0	Dagannoth
+3	1816	4398	2	Dagannoth
+3	1826	4374	3	Dagannoth
+3	1847	4360	1	Dagannoth
+3	1849	4382	2	Dagannoth
+3	1849	4389	1	Dagannoth
+3	1870	4408	1	Dagannoth
+3	1895	4368	0	Dagannoth
+3	2420	10422	0	Dagannoth
+3	2449	10441	0	Dagannoth
+3	2467	10147	0	Dagannoth
+3	2479	10439	0	Dagannoth
+3	2522	10122	0	Dagannoth
+3	2888	4384	0	Dagannoth Kings
+3	3030	3633	0	Dark Warriors'|Fortress
+3	2907	3336	0	Dark Wizards'|Tower
+3	1311	2920	0	Darkmoon|Ravine
+3	1696	3880	0	Dark|Altar
+3	3165	12431	0	Dark|beasts
+3	3227	12397	0	Dark|beasts
+3	3080	9892	0	Dave's|Basement|of Doom
+3	2149	5081	0	Dead people
+3	2865	3592	0	Death|Plateau
+3	3406	5804	0	Debtor|Hideout
+3	2016	9194	0	Deepfin|Mine
+3	3293	3884	0	Demonic|Ruins
+3	3291	3022	0	Desert Mining|Camp
+3	3149	3941	0	Deserted|Keep
+3	3365	3419	0	Digsite
+3	2152	5102	0	Distillery
+3	3048	2648	0	Dognose|Island
+3	2666	9523	0	Dogs
+3	2836	10166	0	Dondakan's|rock
+3	1630	3968	0	Doors of|Dinh
+3	1936	8992	1	Dragons
+3	3808	3560	0	Dragontooth|Island
+3	1247	9503	0	Dragon|Nest
+3	1312	10242	1	Drakes
+3	1348	10241	1	Drakes
+3	2861	9737	0	Dramen Tree
+3	3072	9763	0	Draynor Manor|basement
+3	3104	9655	0	Draynor Sewers
+3	3108	3345	0	Draynor|Manor
+3	2925	3473	0	Druids'|Circle
+3	2145	3547	0	Drumstick|Isle
+3	2583	9659	0	Dungeon|rats
+3	1715	10025	0	Dust devils
+3	3441	10124	0	Dust devils
+3	2745	3763	0	Dvergfjord
+3	3016	3441	0	Dwarven|Mine
+3	3119	9996	0	Earth warriors
+3	1377	9700	0	Earthbound|Cavern
+3	2254	2929	0	Eastern|Graveyard
+3	3659	3520	0	Ectofuntus
+3	3680	9888	0	Ectofuntus
+3	3269	2718	0	Elid|Delta
+3	2856	9638	0	Elvarg
+3	3184	12405	0	Elves
+3	1565	9891	0	Ents
+3	2339	10337	2	Essence|Mine
+3	3361	3345	0	Exam Centre
+3	3166	4547	0	Exit
+3	1249	3739	0	Farming Guild
+3	3122	5298	0	Fear
+3	3551	3551	0	Fenkenstrain's|Castle
+3	2400	5092	0	Fight Cave
+3	2398	5160	0	Fight Pit
+3	2594	3162	0	Fight|Arena
+3	2812	9836	0	Fire Obelisk
+3	1282	10212	2	Fire|giants
+3	1457	9907	0	Fire|giants
+3	1634	10068	0	Fire|giants
+3	2121	9330	0	Fire|giants
+3	2401	9779	0	Fire|giants
+3	2634	9563	2	Fire|giants
+3	2664	9495	0	Fire|giants
+3	3053	10346	0	Fire|giants
+3	1696	3936	0	Fishing Hamlet
+3	2599	3401	0	Fishing|Guild
+3	2776	3288	0	Fishing|Platform
+3	1842	3748	0	Foodhall
+3	1675	3575	0	Forthos Ruin
+3	1562	3154	0	Fortis Aqueduct
+3	1825	3109	0	Fortis|Colosseum
+3	1825	9509	0	Fortis|Colosseum
+3	1760	3146	0	Fortis|Cothon
+3	2918	9889	0	Fountain|of Heroes
+3	3379	3893	0	Fountain|of Rune
+3	3424	4121	0	Frozen Temple
+3	2972	3919	0	Frozen Waste|Plateau
+3	3452	9935	3	Gargoyles
+3	1664	10025	0	Ghosts
+3	1694	10064	0	Ghosts
+3	3230	9546	0	Giant frogs
+3	2523	10165	0	Giant rock crabs
+3	1445	3615	0	Giant|Pit
+3	1812	4367	2	Giant|rock crabs
+3	1836	4410	3	Giant|rock crabs
+3	1907	5227	0	Gift of|Peace
+3	1378	3234	0	Gloomthorn|Trail
+3	2401	3487	0	Gnomeball|Field
+3	3264	9630	0	Goblin Maze
+3	2963	3502	0	Goblin|Village
+3	2912	3744	0	God Wars|Dungeon
+3	3046	10138	0	God Wars|Dungeon
+3	2765	3608	0	Golden|Apple Tree
+3	2284	3426	0	Gorlah
+3	2856	10084	0	Goutweed|store
+3	2022	5221	0	Grain of|Plenty
+3	3168	3477	0	Grand Exchange
+3	2469	3504	0	Grand Tree
+3	1713	3165	0	Grand|Museum
+3	3569	3408	0	Graveyard
+3	1495	3561	0	Graveyard of|Heroes
+3	3167	3673	0	Graveyard of|Shadows
+3	1440	10080	1	Greater demons
+3	1701	10102	0	Greater demons
+3	2634	9499	2	Greater demons
+3	2851	9752	0	Greater demons
+3	3022	10248	0	Greater demons
+3	1280	10208	1	Greater|demons
+3	2158	9336	0	Greater|demons
+3	3430	10151	0	Greater|demons
+3	3808	9831	1	Greater|demons
+3	3336	10106	0	Greater|nechryael
+3	3402	10127	0	Green|dragons
+3	3414	10073	0	Green|dragons
+3	2913	4075	0	Grimstone
+3	2890	10467	0	Grimstone|Dungeon
+3	3107	8868	0	Gryphons
+3	3232	8865	0	Gryphons
+3	3278	9485	0	Guardians
+3	3510	9498	2	Guardians
+3	3167	9635	0	H.A.M. Cult
+3	2969	9819	0	Hammerspike's|hangout
+3	1342	10201	2	Hellhounds
+3	1650	10065	0	Hellhounds
+3	2424	9793	0	Hellhounds
+3	2861	9845	0	Hellhounds
+3	3444	10085	0	Hellhounds
+3	3519	9960	0	Here be odd stuff
+3	3263	9904	0	Here be|dead stuff
+3	2594	9823	0	Here be|goblins
+3	1951	9508	0	Here be|minotaurs
+3	2622	3988	0	Here be|penguins
+3	2656	10400	0	Here be|penguins
+3	3667	9824	0	Here be|spiders
+3	2894	3501	0	Heroes'|Guild
+3	1248	10089	0	Hespori
+3	1414	9590	1	Highlord's|Chamber
+3	1435	9886	0	Hill giants
+3	1635	10012	0	Hill giants
+3	1653	10037	0	Hill giants
+3	1663	10075	0	Hill giants
+3	3046	10321	0	Hill giants
+3	3110	9838	0	Hill giants
+3	2699	9688	0	Hobgoblins
+3	3019	9587	0	Hobgoblins
+3	3123	9865	0	Hobgoblins
+3	3087	5263	0	Hopelessness
+3	3780	3871	0	House|on the|Hill
+3	3116	3675	0	Hunter's|End
+3	1558	3048	0	Hunter|Guild
+3	1558	9459	1	Hunter|Guild
+3	3382	4053	0	Huntsman's|Wood
+3	3496	6072	0	Hut
+3	1310	10269	0	Hydras
+3	1311	10241	0	Hydras
+3	2860	9948	0	Ice Queen's|Lair
+3	2965	9565	0	Ice giants
+3	3341	10058	0	Ice giants
+3	2857	3809	0	Ice path
+3	3051	9577	0	Ice warriors|& giants
+3	3697	3188	0	Icyene|Graveyard
+3	1509	3617	0	Infirmary
+3	2196	3257	0	Iorwerth|Camp
+3	3220	6009	0	Iorwerth|Camp
+3	2721	9446	0	Iron & steel|dragons
+3	2154	9296	0	Iron|dragons
+3	2467	4011	0	Island|of Stone
+3	2530	2533	0	Isle of|Bones
+3	1850	2413	0	Isle of|Serpents
+3	2826	10076	0	Jail
+3	3126	3244	0	Jail
+3	3233	2900	0	Jaldraocht|Pyramid
+3	3365	2845	0	Jaleustrophos|Pyramid
+3	3288	2798	0	Jalsavrah|Pyramid
+3	3365	2705	0	Jaltevas|Pyramid
+3	1688	9999	0	Jellies
+3	1724	10054	0	Jellies
+3	2705	10032	0	Jellies
+3	3431	10105	0	Jellies
+3	2464	3047	0	Jiggig
+3	2848	9496	1	Jogres
+3	2848	9504	0	Jogres
+3	3331	3120	0	Kalphite|Cave
+3	3226	3099	0	Kalphite|Lair
+3	2843	3176	0	Karamja|Volcano
+3	2770	3399	0	Keep|Le Faye
+3	2728	3715	0	Keldagrim|Entrance
+3	1310	1253	0	Key Master
+3	2272	4705	0	King|Black|Dragon
+3	1626	3676	0	Kourend|Castle
+3	3370	11487	0	Kovac
+3	2272	3602	0	Kraken|Cove
+3	1645	3150	0	Kualti|Headquarters
+3	2701	10001	0	Kurask
+3	2708	9972	1	Kurask
+3	3219	12369	0	Kurask
+3	3254	12384	0	Kurask
+3	1182	9200	0	Kurask|Lair
+3	1381	3470	0	Lacerta|Falls
+3	1190	2778	0	Laguna|Aurorae
+3	1374	3650	0	Lake Molch
+3	2610	3444	0	Lake|Hemenster
+3	1510	3434	0	Land's|End
+3	3019	3959	0	Larran's|Chest
+3	3279	3659	0	Larran's|Chest
+3	3142	3644	0	Last Man|Standing
+3	2857	2330	0	Last|Light
+3	3199	3824	0	Lava Dragon|Isle
+3	3079	3848	0	Lava Maze
+3	2737	3374	0	Legends'|Guild
+3	1440	10088	2	Lesser demons
+3	1719	10068	0	Lesser demons
+3	2834	9561	0	Lesser demons
+3	2836	9610	0	Lesser demons
+3	2938	9790	0	Lesser demons
+3	3337	10136	0	Lesser demons
+3	3847	9762	1	Lesser|demons
+3	1624	3826	0	Library
+3	2862	10225	0	Library
+3	3567	4003	0	Lithkren
+3	1503	3707	0	Lizardman|Canyon
+3	1308	9963	0	Lizardman|Caves
+3	1308	3548	0	Lizardman|Settlement
+3	1312	10079	1	Lizardman|Temple
+3	3018	5578	0	Lizards &|Zamorak fighters
+3	2091	3181	0	Lledrith|Island
+3	1686	2991	0	Locus|Oasis
+3	1483	3758	0	Lovakengj|Assembly
+3	1428	3840	0	Lovakite|Mine
+3	3308	3507	0	Lumber Yard
+3	3220	9620	0	Lumbridge|Castle|cellar
+3	3195	3183	0	Lumbridge|Swamp
+3	3253	3144	0	Lum|Lagoon
+3	3107	3933	0	Mage Arena
+3	2533	4704	0	Mage Arena|bank
+3	3363	3303	0	Mage|Training|Arena
+3	2913	6371	2	Main|Block
+3	1440	9556	1	Market
+3	2482	4452	0	Market
+3	2719	5322	0	Market
+3	3080	3250	0	Market
+3	3423	9877	0	Mausoleum
+3	3502	3572	0	Mausoleum
+3	2647	3480	0	McGrubor's|Wood
+3	2930	9644	0	Melzar's|Maze
+3	2937	3248	0	Melzar's|Maze
+3	2779	3553	0	Merwick|Lake
+3	1640	3626	0	Mess
+3	1508	9542	1	Mine
+3	3327	9632	0	Mine
+3	2928	10170	0	Minecarts
+3	3020	3344	0	Mining Guild
+3	3034	9736	0	Mining Guild
+3	1965	3104	0	Minotaurs'|Rest
+3	2518	10258	0	Miscellania|Expansion
+3	1762	5338	1	Mithril|dragons
+3	2603	3218	0	Monastery
+3	3052	3477	0	Monastery
+3	1360	2922	0	Moonrise Brewery|and Winery
+3	1360	9316	0	Moonrise Brewery|and Winery
+3	3476	5791	0	Moser|Settlement
+3	1424	9867	0	Moss giants
+3	1457	9866	0	Moss giants
+3	1660	10008	0	Moss giants
+3	1686	10044	0	Moss giants
+3	2663	9570	0	Moss giants
+3	3253	12468	0	Moss|giants
+3	2784	3670	0	Mountain|Camp
+3	2853	9872	0	Mountain|dwarves
+3	2990	3118	0	Mudskipper|Point
+3	2994	9571	0	Muggers
+3	2914	3161	0	Musa Point
+3	2855	3133	0	Musa|Passage
+3	3730	3821	0	Museum|Camp
+3	3690	3861	0	Mushroom|Forest
+3	2154	3425	0	Mynydd
+3	2457	2848	0	Myths'|Guild
+3	1700	10083	0	Nechryael
+3	3223	12422	0	Nechryael
+3	3228	12459	0	Nechryael
+3	3397	9980	3	Nechryael
+3	2669	3243	0	Necromancer's|Tower
+3	3335	2730	0	Necropolis
+3	1373	3313	0	Nemus|Retreat
+3	1440	9600	1	Neypotzli|Entrance
+3	2608	3120	0	Nightmare|Zone
+3	2908	9872	0	Nora T. Hagg's|cellar
+3	2742	5337	1	Nursery
+3	2440	3151	0	Observatory
+3	3537	9889	0	Obstacle|course
+3	2585	9738	0	Ogres
+3	2586	9608	0	Ogres
+3	1966	9042	1	Ogresses
+3	2011	8989	1	Ogresses
+3	3497	6118	0	Old Manor
+3	2704	5368	0	Oldak's|teleportation|laboratory
+3	1570	3127	0	Ortus|Farm
+3	2386	4427	0	Otherworldly|beings
+3	2502	3489	0	Otto's|Grotto
+3	1707	3064	0	Outer Fortis
+3	2435	3355	0	Outpost
+3	2584	6441	0	Palace
+3	2879	10201	0	Palace
+3	3213	3483	0	Palace
+3	1737	3105	0	Park
+3	3005	3379	0	Park
+3	3046	3380	0	Party Room
+3	3414	3489	0	Paterdomus|Temple
+3	2656	2587	0	Pest|Control
+3	3598	6164	0	Pillars of Sacrifice
+3	2990	9576	0	Pirates
+3	2206	3815	0	Pirates' Cove
+3	3043	3948	0	Pirates'|Hideout
+3	2345	3693	0	Piscatoris|Fishing|Colony
+3	2719	9744	0	Pit scorpions
+3	2576	9568	0	Poison spiders
+3	3088	9951	0	Poison spiders
+3	2935	9754	0	Poisonous|scorpions
+3	2857	9806	0	Poison|spiders
+3	3070	10261	0	Poison|spiders
+3	2155	3122	0	Port|Tyras
+3	2428	4446	0	Puro-puro
+3	2761	10012	0	Pyrefiends
+3	3866	9775	1	Pyrefiends
+3	3349	3618	0	Pyre|Cove
+3	3172	2904	0	Quarry
+3	3488	9504	0	Queen's|Chamber
+3	2335	2273	0	Rainbow's|End
+3	2956	5806	0	Ramarno
+3	2676	3436	0	Ranging|Guild
+3	2659	9635	0	Rat Pits
+3	2976	9632	0	Rat Pits
+3	3239	9872	0	Rats
+3	2834	9586	0	Red Spiders
+3	3134	9955	0	Red Spiders
+3	3179	9884	0	Red Spiders
+3	1822	9936	0	Red dragons
+3	2710	9521	0	Red dragons
+3	2287	2919	0	Red|Base
+3	2991	6351	2	Refugee|Camp
+3	2657	6427	0	Residential|District
+3	3187	3936	0	Resource|Area
+3	1130	3420	0	Ritual|Site
+3	2842	10141	0	River Kelda
+3	3167	3350	0	River Lum
+3	1260	3672	0	River Molch
+3	1624	3200	0	River Ortus
+3	2914	3032	0	River|Amja
+3	2379	3458	0	River|Crannmor
+3	2540	3398	0	River|Dougne
+3	3371	3068	0	River|Elid
+3	1615	3594	0	River|Hos
+3	3403	3437	0	River|Salve
+3	2814	2972	0	River|Shilo
+3	1375	3117	0	River|Varla
+3	1842	3892	0	River|of Souls
+3	2898	2837	0	Rock Island|Prison
+3	1939	4390	2	Rock lobsters
+3	1944	4376	1	Rock lobsters
+3	3463	5767	0	Rocky|Outcrop
+3	1898	4400	0	Rock|lobsters
+3	1950	4362	0	Rock|lobsters
+3	1972	4400	3	Rock|lobsters
+3	2796	10019	0	Rock|slugs
+3	3286	3931	0	Rogues'|Castle
+3	2563	3617	0	Rower's|Arm
+3	2710	7853	0	Ruined|Village
+3	2966	3697	0	Ruins
+3	3164	3735	0	Ruins
+3	1449	3514	0	Ruins|of Morra
+3	2614	9524	0	Salarin the|Twisted
+3	2845	10343	0	Salt Mine
+3	1702	3520	0	Saltpetre
+3	1714	9997	0	Sand|crabs
+3	1844	9902	0	Sarachnis
+3	2592	6369	0	Science|District
+3	3236	3945	0	Scorpion|Pit
+3	3300	9869	0	Scurrius|The Rat King
+3	3123	2839	0	Sea Spirit|Dock
+3	2600	10275	0	Sea snakes
+3	2710	3527	0	Seers'|Eye
+3	1558	3892	0	Settlement|Ruins
+3	1603	10044	0	Shades
+3	3488	9696	0	Shades
+3	3021	10328	0	Shadow|spiders
+3	2700	9774	0	Shadow|warriors
+3	1435	3710	0	Shamans
+3	3304	3126	0	Shantay|Pass
+3	1583	3602	0	Shayzia|Ruin
+3	1395	3539	0	Shayziens'|Wall
+3	3179	8876	0	Shellbane|Gryphon
+3	1568	2786	0	Shimmering|Atoll
+3	1572	3311	0	Shipwreck|Cove
+3	2078	2720	0	Shipyard
+3	2990	3055	0	Shipyard
+3	2452	4478	0	Shrine
+3	3808	9747	1	Shura
+3	3321	3793	0	Silk|Chasm
+3	3423	10203	2	Silk|Chasm
+3	3362	3485	0	Silvarea
+3	2741	3574	0	Sinclair|Mansion
+3	2970	4794	0	Sire
+3	2980	4857	0	Sire
+3	3105	4858	0	Sire
+3	3110	4793	0	Sire
+3	3057	9547	0	Skeletal wyverns
+3	3181	3682	0	Skeletal|Tomb
+3	1639	10048	0	Skeletons
+3	2836	9653	0	Skeletons
+3	2857	9572	0	Skeletons
+3	3109	9942	0	Skeletons
+3	3121	9899	0	Skeletons|& zombies
+3	3560	9866	0	Skullball
+3	3424	9924	3	Slayer|Tower
+3	3429	3555	0	Slayer|Tower
+3	2408	9438	0	Smoke devils
+3	3308	9530	0	Soldiers
+3	3330	9486	0	Soldiers
+3	3474	9493	2	Soldiers
+3	2713	3410	0	Sorcerer's|Tower
+3	2207	2915	0	Soul|Obelisk
+3	3168	9696	0	Sourhog Cave
+3	3038	3294	0	South Falador|Farm
+3	1613	10010	0	Spectres
+3	2606	9638	0	Spiders
+3	1286	9775	0	Stalker|Den
+3	2696	5277	1	Station
+3	1602	10059	0	Steel|dragons
+3	3567	6054	0	Stone Circle
+3	1740	2969	0	Stonecutter|Outpost
+3	1505	9700	0	Streambound|Cavern
+3	1446	3885	0	Sulphur|Mine
+3	1335	10185	1	Sulphur|lizards
+3	2227	8738	0	Sunbleak|Cave
+3	2212	2327	0	Sunbleak|Island
+3	2656	6372	0	Sunken|Cathedral
+3	1681	3166	0	Sunrise|Palace
+3	1248	3169	0	Tal Teok
+3	1173	3489	0	Talon's|Grasp
+3	2383	4380	0	Tanglefeet
+3	3680	3781	0	Tar|Swamp
+3	1312	10207	0	Tasakaal
+3	2333	2770	0	Tear of|the Soul
+3	3260	9522	2	Tears of|Guthix
+3	2746	5342	0	Tegdak
+3	1175	3430	0	Temple
+3	1842	9960	0	Temple Spiders
+3	3150	4650	0	Terror dogs
+3	1758	2665	0	The Crown|Jewel
+3	2977	3753	0	The Forgotten|Cemetery
+3	1385	3830	0	The Forsaken|Tower
+3	3033	6115	1	The Gauntlet
+3	2272	5337	0	The Inferno
+3	3356	2205	0	The Little|Pearl
+3	3431	5845	0	The Mountain
+3	3109	3025	0	The Node
+3	2977	2271	0	The Onyx|Crest
+3	3200	2485	0	The Sacred|Grove
+3	1770	10143	0	The Warrens
+3	1503	3960	0	The White|Cliffs of Lova
+3	2362	9456	0	Thermonuclear|Smoke Devil
+3	1393	9635	0	The|Blood Moon
+3	1441	9683	0	The|Blue Moon
+3	1836	3627	0	The|Dibber
+3	1489	9635	0	The|Eclipse Moon
+3	3500	3384	0	The|Hollows
+3	3808	9762	1	The|Nightmare
+3	3070	9387	0	The|Pandemonium
+3	1450	3190	0	The|Teomat
+3	1630	4011	0	The|Wintertodt
+3	2447	4429	0	Throne room
+3	3130	9935	0	Thugs
+3	1806	3507	0	Tithe Farm
+3	3275	3227	0	Toll|Gate
+3	4076	4434	0	Tormented|Demons
+3	1641	3225	0	Tower of|Ascension
+3	3473	4036	0	Tower of|Bounty
+3	2650	3213	0	Tower of|Life
+3	1573	3822	0	Tower of|Magic
+3	3552	6107	0	Town Center
+3	3500	6169	0	Trading Post
+3	3298	12453	0	Trahaearn|Mine
+3	3500	5873	0	Trinity|Outpost
+3	2892	3678	0	Trollheim
+3	2400	10272	1	Trolls
+3	2790	10132	0	Trolls
+3	2829	10082	2	Troll|generals
+3	3786	2998	0	Trouble|Brewing
+3	2716	10011	0	Turoth
+3	1697	3257	0	Twilight|Temple
+3	2180	3147	0	Tyras|Camp
+3	1801	9939	0	Undead|druids
+3	1811	9968	0	Undead|druids
+3	1850	9939	0	Undead|druids
+3	2443	3315	0	Underground|Pass
+3	2272	4066	0	Ungael
+3	1570	3940	0	Unmarked|Grave
+3	2692	5304	0	Ur-meg
+3	2733	5366	1	Ur-tag
+3	2723	5331	0	Ur-vass
+3	2716	5344	0	Ur-zek & Ur-taal
+3	3489	3043	0	Uzer|Oasis
+3	3245	9773	0	VTAM Corporation
+3	1886	2984	0	Vatrachos|Island
+3	3662	3220	0	Ver Sinhaza
+3	2606	3557	0	Vesmjos
+3	3223	3786	0	Vet'ion's|Rest
+3	3295	10202	1	Vet'ion's|Rest
+3	1448	2933	0	Villa|Lucens
+3	1451	9329	0	Villa|Lucens
+3	1808	3560	0	Vinery
+3	2509	7758	0	Virer|Hunting|Ground
+3	1440	10084	0	Voice of Yama
+3	3780	3781	0	Volcano
+3	1794	4383	2	Wallasalki
+3	1795	4403	3	Wallasalki
+3	1802	4387	1	Wallasalki
+3	2506	10145	0	Wallasalki
+3	1488	3636	0	War Tent
+3	2854	3564	0	Warriors'|Guild
+3	2522	3756	0	Waterbirth|Island
+3	1738	5356	0	Waterfiends
+3	3183	12456	0	Waterfiends
+3	3240	9704	0	Watermill|cellar
+3	3184	3743	0	Web|Chasm
+3	2163	2902	0	Western|Graveyard
+3	2961	3345	0	White Knights'|Castle
+3	3022	10354	0	Wine of|Zamorak
+3	2067	2608	0	Wintumber|Island
+3	2715	5270	0	Wire|machine
+3	3102	9561	0	Wizards' Tower
+3	3112	3153	0	Wizards' Tower
+3	2586	9489	0	Wizards'|Guild
+3	2589	3077	0	Wizards'|Guild
+3	1481	9506	1	Wolf|Den
+3	1613	3490	0	Woodcutting|Guild
+3	1263	10158	0	Wyrms
+3	1273	10189	0	Wyrms
+3	2593	8639	0	Wyrmscraig|Cavern
+3	3616	10208	0	Wyverns
+3	3616	10272	0	Wyverns|Task Only
+3	1580	3530	0	Xeric's|Look out
+3	1311	3618	0	Xeric's|Shrine
+3	1504	10084	0	Yama
+3	2664	3102	0	Yanille|Chain
+3	2218	3476	0	Ynysdail
+3	2271	9881	0	Ynysdail|Cavern
+3	3035	6051	0	Zalcano
+3	2744	5351	2	Zanik's|bedroom
+3	2842	9766	0	Zombies
+3	2675	9682	0	Zombies & rocks
+3	2201	3068	0	Zul-Andra
+3	2270	3074	0	Zulrah's|shrine
