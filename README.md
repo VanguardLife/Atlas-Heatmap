@@ -1,4 +1,4 @@
-# Gielinor Atlas
+# Atlas Heatmap
 
 A RuneLite plugin that records what happens on every tile you stand on (where you walk, train,
 kill, loot, teleport, die and sail) and shows it all as heatmaps on a full world map in its own
@@ -6,7 +6,7 @@ window. Everything stays on your own PC.
 
 ## Getting started
 
-1. Install **Gielinor Atlas** from the Plugin Hub and play as usual; tracking starts at login.
+1. Install **Atlas Heatmap** from the Plugin Hub and play as usual; tracking starts at login.
 2. Click the heat icon in the RuneLite side panel and press **Open map window**.
 3. Optional: press **Download map images** in that window to see the world map under the heatmap
    (see *Privacy and network* below). Without it the heatmap is shown on a dark background.
@@ -59,7 +59,7 @@ Per account:
 ## Privacy and network
 
 - Only your own character is tracked, and everything is saved in RuneLite's own folder on your PC
-  (`.runelite/plugin-data/tile-heatmap`). Nothing is uploaded or sent anywhere.
+  (`.runelite/plugin-data/atlas-heatmap`). Nothing is uploaded or sent anywhere.
 - Other players' names are only kept for your own deaths and kills: who killed you, and whom you
   killed. Chat messages are only counted per tile; what you wrote is never saved.
 - GE prices come from the price list RuneLite already keeps; high alch values come from the game's
@@ -164,7 +164,7 @@ they download fresh as you look around. Without them the window shows the heatma
 
 ## Data files
 
-Everything is in `.runelite/plugin-data/tile-heatmap`, as plain JSON and CSV files you can open
+Everything is in `.runelite/plugin-data/atlas-heatmap`, as plain JSON and CSV files you can open
 yourself:
 
 ```

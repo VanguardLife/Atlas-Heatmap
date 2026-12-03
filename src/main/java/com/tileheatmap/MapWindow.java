@@ -257,7 +257,7 @@ class MapWindow extends JFrame
 		SpriteManager spriteManager, ConfigManager configManager, TileHeatmapConfig config, MapTileCache tileCache, BufferedImage icon,
 		Supplier<int[]> me, SkillIconManager skillIcons)
 	{
-		super("Gielinor Atlas");
+		super("Atlas Heatmap");
 		this.me = me;
 		this.skillIcons = skillIcons;
 		this.storeSupplier = storeSupplier;
@@ -813,7 +813,7 @@ class MapWindow extends JFrame
 			.setDialogTitle("Save map as image")
 			.addExtensionFilter("PNG image", "png")
 			.setDefaultExtension("png")
-			.setFileName("tile-heatmap-" + LocalDate.now() + ".png")
+			.setFileName("atlas-heatmap-" + LocalDate.now() + ".png")
 			.showDialog(this);
 		if (chosen == null || chosen.isEmpty())
 		{

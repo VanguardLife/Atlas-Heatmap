@@ -37,7 +37,7 @@ class HeatmapPanel extends PluginPanel
 		setLayout(new BorderLayout(0, 10));
 		setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
 
-		JLabel title = new JLabel("Gielinor Atlas");
+		JLabel title = new JLabel("Atlas Heatmap");
 		title.setFont(FontManager.getRunescapeBoldFont());
 		title.setForeground(ColorScheme.BRAND_ORANGE);
 		add(title, BorderLayout.NORTH);
@@ -118,7 +118,7 @@ class HeatmapPanel extends PluginPanel
 			kills.setText("Kills: " + Fmt.num(store.totalKills.get()));
 			loot.setText("Loot: " + Fmt.num(store.totalLootValue.get()) + " GE / " + Fmt.num(store.totalLootHa.get()) + " alch");
 		}
-		folder.setText(plugin.getDataRoot() == null ? "Data folder could not be opened" : "Data: .runelite/plugin-data/tile-heatmap");
+		folder.setText(plugin.getDataRoot() == null ? "Data folder could not be opened" : "Data: .runelite/plugin-data/atlas-heatmap");
 		backup.setText(plugin.getBackupStatus());
 	}
 }

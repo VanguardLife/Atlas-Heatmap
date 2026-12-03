@@ -85,12 +85,11 @@ import net.runelite.http.api.loottracker.LootRecordType;
 
 @Slf4j
 @PluginDescriptor(
-	name = "Gielinor Atlas",
+	name = "Atlas Heatmap",
 	description = "Heatmaps of everywhere you've been: XP, kills, loot, deaths and teleports on every tile, stored locally on your computer",
 	tags = {"heatmap", "atlas", "xp", "tile", "map", "tracker", "kills", "loot", "session", "teleport", "deaths"},
-	// data lives in .runelite/plugin-data/tile-heatmap; data from older versions in .runelite/tile-heatmap is moved there
-	internalName = "tile-heatmap",
-	legacyDataDirectory = "tile-heatmap"
+	// data lives in .runelite/plugin-data/atlas-heatmap
+	internalName = "atlas-heatmap"
 )
 public class TileHeatmapPlugin extends Plugin
 {
@@ -143,7 +142,7 @@ public class TileHeatmapPlugin extends Plugin
 	private volatile WorldPoint currentTile;
 	@Getter
 	private volatile String backupStatus = "No backup yet this session";
-	/** The plugin's data folder (.runelite/plugin-data/tile-heatmap), or null when it couldn't be opened. */
+	/** The plugin's data folder (.runelite/plugin-data/atlas-heatmap), or null when it couldn't be opened. */
 	@Getter
 	private volatile Filepath dataRoot;
 
@@ -230,7 +229,7 @@ public class TileHeatmapPlugin extends Plugin
 		catch (IOException e)
 		{
 			dataRoot = null;
-			log.warn("Unable to open the Gielinor Atlas data folder; nothing will be recorded", e);
+			log.warn("Unable to open the Atlas Heatmap data folder; nothing will be recorded", e);
 		}
 		housekeepingTask = io.scheduleWithFixedDelay(this::housekeeping, 5, 5, TimeUnit.SECONDS);
 
@@ -241,7 +240,7 @@ public class TileHeatmapPlugin extends Plugin
 
 		panel = new HeatmapPanel(this);
 		navButton = NavigationButton.builder()
-			.tooltip("Gielinor Atlas")
+			.tooltip("Atlas Heatmap")
 			.icon(icon())
 			.priority(8)
 			.panel(panel)
@@ -341,7 +340,7 @@ public class TileHeatmapPlugin extends Plugin
 			StringBuilder sb = new StringBuilder();
 			if (!file.exists())
 			{
-				sb.append("# Chat lines seen with gathering XP that Gielinor Atlas could not turn into an item.").append(System.lineSeparator())
+				sb.append("# Chat lines seen with gathering XP that Atlas Heatmap could not turn into an item.").append(System.lineSeparator())
 					.append("# Numbers are replaced by #. Each line is written once.").append(System.lineSeparator());
 			}
 			String line;
@@ -477,7 +476,7 @@ public class TileHeatmapPlugin extends Plugin
 		}
 		catch (Throwable t)
 		{
-			log.warn("Gielinor Atlas housekeeping failed", t);
+			log.warn("Atlas Heatmap housekeeping failed", t);
 		}
 	}
 
@@ -500,13 +499,13 @@ public class TileHeatmapPlugin extends Plugin
 		{
 			Filepath out = BackupManager.backup(s, root, config.maxBackups());
 			backupStatus = "Last backup " + time;
-			log.debug("Gielinor Atlas backup written to {}", out);
+			log.debug("Atlas Heatmap backup written to {}", out);
 		}
 		catch (Exception e)
 		{
 			s.markChanged();
 			backupStatus = "Backup FAILED " + time;
-			log.warn("Gielinor Atlas backup failed", e);
+			log.warn("Atlas Heatmap backup failed", e);
 		}
 	}
 
@@ -636,7 +635,7 @@ public class TileHeatmapPlugin extends Plugin
 		}
 		catch (Exception e)
 		{
-			log.warn("Unable to open Gielinor Atlas data in {}", root, e);
+			log.warn("Unable to open Atlas Heatmap data in {}", root, e);
 			return null;
 		}
 	}

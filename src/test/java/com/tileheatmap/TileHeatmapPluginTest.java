@@ -4,7 +4,7 @@ import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
 /**
- * Launches RuneLite with the Gielinor Atlas plugin loaded.
+ * Launches RuneLite with the Atlas Heatmap plugin loaded.
  */
 public class TileHeatmapPluginTest
 {

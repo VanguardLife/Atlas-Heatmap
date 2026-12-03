@@ -251,7 +251,7 @@ public interface TileHeatmapConfig extends Config
 
 	// ------------------------------------------------------------------- storage
 
-	@ConfigSection(name = "Storage & backups", description = "How often data is saved and backed up (data is in .runelite/plugin-data/tile-heatmap)", position = 30)
+	@ConfigSection(name = "Storage & backups", description = "How often data is saved and backed up (data is in .runelite/plugin-data/atlas-heatmap)", position = 30)
 	String storageSection = "storage";
 
 	@Range(min = 10, max = 3600)
