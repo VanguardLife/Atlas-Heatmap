@@ -68,6 +68,21 @@ final class Fs
 		}
 	}
 
+	/** The folders directly inside {@code dir}, by name; empty when it doesn't exist. */
+	static List<Filepath> listDirs(Filepath dir) throws IOException
+	{
+		if (!dir.isDirectory())
+		{
+			return Collections.emptyList();
+		}
+		try (Stream<Filepath> s = dir.walk(1))
+		{
+			return s.filter(p -> !p.equals(dir) && p.isDirectory())
+				.sorted()
+				.collect(Collectors.toCollection(ArrayList::new));
+		}
+	}
+
 	static Filepath sibling(Filepath file, String suffix)
 	{
 		return file.getParent().joinSegment(file.getFileName() + suffix);

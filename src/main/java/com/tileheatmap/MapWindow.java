@@ -91,9 +91,23 @@ class MapWindow extends JFrame
 		Metric.SAILING, Metric.SAILING_OWN, Metric.SAILING_OTHER, Metric.MOVEMENT,
 		Metric.BEST_XP_DROP, Metric.BEST_VISIT_XP, Metric.BEST_SESSION_XP};
 
+	/** The logged-in character's data, or null. */
 	private final Supplier<DataStore> storeSupplier;
+	/** The plugin's data folder, where every character's data is. */
+	private final Supplier<Filepath> dataRoot;
 	/** Your position {x, y, plane}, or null when not logged in. */
 	private final Supplier<int[]> me;
+	/** Which character's data to show. */
+	private final JComboBox<Characters.Entry> characterBox = new JComboBox<>();
+	private boolean fillingCharacters;
+	/** The characters with data, most recently played first. */
+	private List<Characters.Entry> characters = new ArrayList<>();
+	/** The character picked in the list, or null to follow whoever is logged in. */
+	private String pickedId;
+	/** Another character's data, opened read-only for viewing. */
+	private DataStore viewStore;
+	/** The character whose data is being opened, or null. */
+	private String opening;
 	private final SkillIconManager skillIcons;
 	/** True until the map has been centred once (on your position when known). */
 	private boolean firstCentre = true;
@@ -255,12 +269,14 @@ class MapWindow extends JFrame
 
 	MapWindow(Supplier<DataStore> storeSupplier, Runnable flushLogs, ScheduledExecutorService io, Gson gson, ItemManager itemManager,
 		SpriteManager spriteManager, ConfigManager configManager, TileHeatmapConfig config, MapTileCache tileCache, BufferedImage icon,
-		Supplier<int[]> me, SkillIconManager skillIcons)
+		Supplier<int[]> me, SkillIconManager skillIcons, Supplier<Filepath> dataRoot)
 	{
 		super("Atlas Heatmap");
-		this.me = me;
+		// your position only belongs on the map of the character you're logged in as
+		this.me = () -> me != null && showingLive() ? me.get() : null;
 		this.skillIcons = skillIcons;
 		this.storeSupplier = storeSupplier;
+		this.dataRoot = dataRoot;
 		this.flushLogs = flushLogs;
 		this.io = io;
 		this.gson = gson;
@@ -291,7 +307,7 @@ class MapWindow extends JFrame
 			{
 				return skillIcon(name);
 			}
-		}, me);
+		}, this.me);
 		canvas.onSelect = t -> renderDetail();
 		canvas.onBox = b -> renderAreas();
 		canvas.onHover = hoverText::setText;
@@ -334,7 +350,19 @@ class MapWindow extends JFrame
 		right.add(canvas, BorderLayout.CENTER);
 		right.add(status, BorderLayout.SOUTH);
 
-		JSplitPane split = new JSplitPane(JSplitPane.HORIZONTAL_SPLIT, tabs, right);
+		// which character's data is shown, above the tabs (it applies to all of them)
+		JPanel who = new JPanel(new BorderLayout(8, 0));
+		who.setBorder(BorderFactory.createEmptyBorder(6, 8, 4, 8));
+		who.add(new JLabel("Character"), BorderLayout.WEST);
+		who.add(characterBox, BorderLayout.CENTER);
+		characterBox.setToolTipText("Whose data to show. Other characters are shown as last saved; "
+			+ "your position only shows for the character you're logged in as.");
+		characterBox.addActionListener(e -> characterPicked());
+		JPanel side = new JPanel(new BorderLayout());
+		side.add(who, BorderLayout.NORTH);
+		side.add(tabs, BorderLayout.CENTER);
+
+		JSplitPane split = new JSplitPane(JSplitPane.HORIZONTAL_SPLIT, side, right);
 		split.setDividerLocation(370);
 		split.setResizeWeight(0);
 		getContentPane().add(split);
@@ -355,6 +383,7 @@ class MapWindow extends JFrame
 
 		fillPeriods();
 		updateMapButton();
+		refreshCharacters();
 		reloadAll(true);
 		refreshTimer.start();
 	}
@@ -1612,7 +1641,9 @@ class MapWindow extends JFrame
 		int[] pos = me == null ? null : me.get();
 		if (pos == null)
 		{
-			hoverText.setText("Your position is known once you are logged in.");
+			hoverText.setText(storeSupplier.get() != null && !showingLive()
+				? "You're logged in as a different character than the one shown."
+				: "Your position is known once you are logged in.");
 			return false;
 		}
 		canvas.cx = pos[0] + 0.5;
@@ -2147,6 +2178,10 @@ class MapWindow extends JFrame
 			return;
 		}
 		tick++;
+		if (tick % 10 == 0)
+		{
+			refreshCharacters(); // a new character, a name change, or a different login
+		}
 		Period p = (Period) period.getSelectedItem();
 		if (p == null || p.allTime())
 		{
@@ -2162,19 +2197,192 @@ class MapWindow extends JFrame
 		}
 	}
 
+	// ------------------------------------------------------------- characters
+
+	/** Whether the map shows the character that is logged in right now. */
+	private boolean showingLive()
+	{
+		DataStore live = storeSupplier.get();
+		return live != null && live == loadedStore;
+	}
+
+	/**
+	 * The data to show: the picked character's, or whoever is logged in; when logged out, the most
+	 * recently played character. Null while another character's data is still being opened.
+	 */
+	private DataStore shownStore()
+	{
+		DataStore live = storeSupplier.get();
+		String want = pickedId;
+		if (want == null)
+		{
+			if (live != null)
+			{
+				return live;
+			}
+			if (characters.isEmpty())
+			{
+				return null;
+			}
+			want = characters.get(0).id;
+		}
+		if (live != null && live.getProfileId().equals(want))
+		{
+			return live; // never a second copy of the data being written to
+		}
+		if (viewStore != null && viewStore.getProfileId().equals(want))
+		{
+			return viewStore;
+		}
+		openCharacter(want);
+		return null;
+	}
+
+	/** Opens another character's data, read-only, in the background, then shows it. */
+	private void openCharacter(String id)
+	{
+		Filepath root = dataRoot == null ? null : dataRoot.get();
+		if (root == null || id.equals(opening))
+		{
+			return;
+		}
+		opening = id;
+		io.execute(() ->
+		{
+			DataStore opened = null;
+			try
+			{
+				opened = new DataStore(root, id, gson);
+				opened.loadAll();
+			}
+			catch (Exception e)
+			{
+				log.warn("Unable to open the data of character {}", id, e);
+			}
+			DataStore done = opened;
+			SwingUtilities.invokeLater(() ->
+			{
+				if (!id.equals(opening))
+				{
+					return; // another character was picked meanwhile
+				}
+				opening = null;
+				if (done == null)
+				{
+					hoverText.setText("That character's data could not be opened.");
+					return;
+				}
+				viewStore = done;
+				reloadAll(true);
+			});
+		});
+	}
+
+	private void characterPicked()
+	{
+		Characters.Entry c = (Characters.Entry) characterBox.getSelectedItem();
+		if (fillingCharacters || c == null)
+		{
+			return;
+		}
+		DataStore live = storeSupplier.get();
+		// picking the logged-in character means: follow whoever is logged in again
+		pickedId = live != null && live.getProfileId().equals(c.id) ? null : c.id;
+		reloadAll(true);
+	}
+
+	/** Reads which characters have data (in the background) and fills the list. */
+	private void refreshCharacters()
+	{
+		Filepath root = dataRoot == null ? null : dataRoot.get();
+		if (root == null)
+		{
+			return;
+		}
+		io.execute(() ->
+		{
+			List<Characters.Entry> found;
+			try
+			{
+				found = Characters.list(root, gson);
+			}
+			catch (Exception e)
+			{
+				log.warn("Unable to list the characters", e);
+				return;
+			}
+			SwingUtilities.invokeLater(() ->
+			{
+				boolean first = characters.isEmpty() && !found.isEmpty();
+				characters = found;
+				fillCharacters();
+				if (first && loadedStore == null)
+				{
+					reloadAll(true); // logged out: show the most recent character now that it's known
+				}
+			});
+		});
+	}
+
+	/** Puts the characters in the list, marks who is logged in, and selects the one shown. */
+	private void fillCharacters()
+	{
+		DataStore live = storeSupplier.get();
+		String liveId = live == null ? null : live.getProfileId();
+		String shownId = loadedStore != null ? loadedStore.getProfileId() : pickedId;
+		fillingCharacters = true;
+		characterBox.removeAllItems();
+		Characters.Entry selected = null;
+		boolean liveListed = false;
+		for (Characters.Entry c : characters)
+		{
+			Characters.Entry item = c.withLive(c.id.equals(liveId));
+			liveListed |= item.live;
+			characterBox.addItem(item);
+			if (c.id.equals(shownId))
+			{
+				selected = item;
+			}
+		}
+		if (live != null && !liveListed)
+		{
+			// logged in on a character whose data folder was only just made
+			Characters.Entry item = new Characters.Entry(liveId, live.displayName(), null, "", true);
+			characterBox.insertItemAt(item, 0);
+			if (liveId.equals(shownId))
+			{
+				selected = item;
+			}
+		}
+		if (selected != null)
+		{
+			characterBox.setSelectedItem(selected);
+		}
+		fillingCharacters = false;
+	}
+
 	/** @param fresh the period changed: also reload the route and move the map */
 	private void reloadAll(boolean fresh)
 	{
-		DataStore s = storeSupplier.get();
+		DataStore s = shownStore();
 		if (s == null)
 		{
-			hoverText.setText("Log in to the game to see your data.");
+			hoverText.setText(opening != null ? "Opening that character's data…"
+				: characters.isEmpty() ? "Log in to the game to see your data." : "Pick a character above.");
 			return;
 		}
 		boolean switched = s != loadedStore;
 		loadedStore = s;
 		if (switched)
 		{
+			if (viewStore != null && viewStore != s)
+			{
+				viewStore = null; // done with the character shown before
+			}
+			setTitle("Atlas Heatmap · " + (s.displayName() != null ? s.displayName() : "your character"));
+			hoverText.setText(" ");
+			fillCharacters();
+			firstCentre = showingLive(); // your own character: centre on you; others: on their busiest tile
 			loadMeta(true);
 			fresh = true;
 		}

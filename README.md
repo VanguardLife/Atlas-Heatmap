@@ -94,6 +94,12 @@ sailing), or one of the XP records.
 It opens centred on where you are standing (marked with the "you are here" arrow); *Go to my
 position* jumps back there.
 
+**Character** (at the top of the window) lists every character with data on this computer, most
+recently played first, with the one you're logged in on marked. Pick another to see its heatmap,
+sessions, loot, teleports and deaths, even while you play a different character or are logged
+out. Each account is kept apart by the game's own account id, so a name change doesn't split its
+data, and special game modes (Leagues, Deadman, ...) are listed as separate characters.
+
 - **Map** – pick the *Period* (all time, today, last 7 / 30 days, or one session), what to show
   (with a skill / monster / item filter), the plane and the colour scale; click a tile for its full
   breakdown; *Hottest tiles*; *Save map as image*. *Map style*: **Navy** (default – the map in dark

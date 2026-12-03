@@ -1608,7 +1608,7 @@ public class TileHeatmapPlugin extends Plugin
 			if (mapWindow == null || !mapWindow.isDisplayable())
 			{
 				mapWindow = new MapWindow(this::getStore, this::flushLogs, io, gson, itemManager, spriteManager, configManager, config, tileCache, icon(),
-					this::myPosition, skillIconManager);
+					this::myPosition, skillIconManager, this::getDataRoot);
 			}
 			mapWindow.setVisible(true);
 			mapWindow.toFront();
